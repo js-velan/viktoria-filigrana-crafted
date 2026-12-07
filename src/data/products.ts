@@ -151,7 +151,7 @@ export const products: Product[] = [
 
 { name: "Cadena Celeste", price: 120000, image: "/products/cadena-celeste.webp", category: "Cadenas" },
 
-{ name: "Cadena Delfin", price: 90000, image: "/products/cadena-delfin.webp", category: "Cadenas" },
+{ name: "Cadena Delfin", price: 110000, image: "/products/cadena-delfin.webp", category: "Cadenas" },
 
 { name: "Cadena Fiore", price: 70000, image: "/products/cadena-fiore.webp", category: "Cadenas" },
 
